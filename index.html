@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Mini-Clone | Studio Ghibli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-content">
+      <div class="nav-left">
+        <h1 class="logo">NETFLIX</h1>
+        <ul class="nav-links">
+          <li>Home</li>
+          <li>TV Shows</li>
+          <li>Movies</li>
+          <li>New & Popular</li>
+          <li>My List</li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <span class="icon">🔍</span>
+        <span class="icon">🔔</span>
+        <div class="profile-pic"></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h1 id="heroTitle">Film Title</h1>
+        <p id="heroDescription">Film description goes here...</p>
+        <div class="hero-buttons">
+          <button class="btn btn-white">▶ Play</button>
+          <button class="btn btn-gray" id="heroMoreInfo">ⓘ More Info</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROWS CONTAINER -->
+  <main id="rowsContainer">
+    <!-- Rows will be injected here by JS -->
+  </main>
+
+  <!-- MOVIE MODAL -->
+  <div id="movieModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <img id="modalBanner" src="" alt="Banner">
+      <div class="modal-details">
+        <div class="modal-header">
+          <h2 id="modalTitle">Title</h2>
+          <div class="modal-stats">
+            <span id="modalYear">Year</span>
+            <span id="modalScore" class="score-badge">98% Match</span>
+            <span class="quality-badge">HD</span>
+          </div>
+        </div>
+        <p id="modalDescription">Description...</p>
+        <p id="modalCrew"><strong>Director:</strong> <span id="modalDirector"></span></p>
+      </div>
+    </div>
+    <div class="modal-backdrop"></div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
